@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERFUME CULTURE | Crafting Identity Through Fragrance</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">PERFUME CULTURE</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="story.html">Story</a>
+            <a href="discover.html">Discover</a>
+        </div>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon">Cart (0)</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section Horizontal Scroll -->
+        <section class="hero-container" id="hero">
+            <div class="hero-wrapper">
+                
+                <!-- Section 1 -->
+                <div class="hero-panel panel-1">
+                    <div class="hero-bg" style="background-image: linear-gradient(to right, rgba(10,10,10,0.9), rgba(10,10,10,0.4)), url('assets/perfume_bottle_1_1774931363808.png');"></div>
+                    <div class="hero-content">
+                        <h1 class="brand-title">PERFUME CULTURE</h1>
+                        <p class="tagline">Crafting Identity Through Fragrance</p>
+                        <div class="cta-group">
+                            <a href="collection.html" class="btn btn-primary">Explore Collection</a>
+                            <a href="collection.html" class="btn btn-outline">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2 -->
+                <div class="hero-panel panel-2">
+                    <div class="hero-bg" style="background-image: linear-gradient(to left, rgba(10,10,10,0.95), rgba(10,10,10,0.3)), url('assets/perfume_bottle_2_1774931383191.png');"></div>
+                    <div class="hero-content right-align">
+                        <h2 class="sub-title">Midnight Elixir</h2>
+                        <p class="description">A scent that captures the essence of the night. Dark, mysterious, and beautifully complex.</p>
+                        <a href="collection.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Section 3 -->
+                <div class="hero-panel panel-3">
+                    <div class="hero-bg" style="background-image: linear-gradient(to top, rgba(10,10,10,0.9), rgba(10,10,10,0.3)), url('assets/perfume_bottle_3_1774931429309.png'); background-position: center bottom;"></div>
+                    <div class="hero-content center-align">
+                        <h2 class="sub-title">Golden Amber</h2>
+                        <p class="description">Warm, rich, and undeniably luxurious.</p>
+                        <a href="discover.html" class="btn btn-primary">Discover More</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Scroll Indicator Overlay -->
+            <div class="scroll-indicator">
+                <span>SCROLL TO DISCOVER</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- Featured Collection -->
+        <section class="collection" id="collection">
+            <div class="section-header fade-up">
+                <h2>Curated Collection</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="collection-grid">
+                
+                <div class="product-card fade-up">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_1_1774931363808.png" alt="Oud Majesty">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oud Majesty</h3>
+                        <p>Deep wood and spiced amber</p>
+                        <span class="price">$245</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up delay-1">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_2_1774931383191.png" alt="Azure Mist">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Azure Mist</h3>
+                        <p>Fresh breeze, silver notes</p>
+                        <span class="price">$195</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up delay-2">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_3_1774931429309.png" alt="Rose Gold Radiance">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rose Gold Radiance</h3>
+                        <p>Floral heart, marble base</p>
+                        <span class="price">$285</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Signature Experience -->
+        <section class="experience" id="experience">
+            <div class="experience-split">
+                <div class="experience-image">
+                    <div class="parallax-bg" style="background-image: url('assets/perfume_bottle_3_1774931429309.png');"></div>
+                </div>
+                <div class="experience-text fade-up">
+                    <h2 class="section-title">The Art of Perfumery</h2>
+                    <p class="story-text">Every bottle is a masterclass in craftsmanship. We source the rarest ingredients from around the globe to construct scents that resonate with culture, memory, and profound identity.</p>
+                    <p class="story-text">Our process respects tradition while embracing modern molecular science to ensure maximum longevity and an evolving fragrance journey that reveals itself beautifully over time.</p>
+                    <a href="story.html" class="btn btn-outline">Read Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Fragrance Showcase -->
+        <section class="interactive" id="interactive">
+            <div class="interactive-header fade-up">
+                <h2>Olfactive Journey</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="interactive-container">
+                <!-- Floating Notes -->
+                <div class="notes-panel left-notes">
+                    <div class="note top-note fade-up">
+                        <h4>Top Notes (0-15 min)</h4>
+                        <p>Bergamot, Pink Peppercorn, Cardamom</p>
+                    </div>
+                    <div class="note base-note fade-up" style="margin-top: 150px;">
+                        <h4>Base Notes (12+ hrs)</h4>
+                        <p>Oud Wood, Vanilla Absolute, Musk</p>
+                    </div>
+                </div>
+
+                <!-- Center Bottle Element -->
+                <div class="interactive-bottle scale-up">
+                    <img src="assets/perfume_bottle_2_1774931383191.png" alt="Interactive Bottle" class="bottle-img">
+                    <div class="glow-effect"></div>
+                </div>
+
+                <div class="notes-panel right-notes">
+                    <div class="note heart-note fade-up" style="margin-top: 80px;">
+                        <h4>Heart Notes (1-4 hrs)</h4>
+                        <p>Damascena Rose, Iris Pallida</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Brand Philosophy -->
+        <section class="about" id="about">
+            <div class="about-content fade-up">
+                <h2>Crafting Your Aura</h2>
+                <div class="divider"></div>
+                <p class="quote">"We believe fragrance is an invisible garment. It introduces you before you speak and lingers affectionately after you depart."</p>
+                <p>Perfume Culture was born from the desire to create liquid identities for the modern connoisseur. Each drop embodies a narrative of luxury, heritage, and uncompromising quality.</p>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="testimonial-slider fade-up">
+                <div class="testimonial-card">
+                    <p class="testament-text">"The most sophisticated fragrance I have ever worn. It commands attention without being loud."</p>
+                    <p class="testament-author">— VOGUE BEAUTY</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>PERFUME CULTURE</h2>
+                    <p>Subscribe for exclusive releases and private viewings.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Email Address">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Shop</h4>
+                        <a href="collection.html">Best Sellers</a>
+                        <a href="collection.html">Discovery Sets</a>
+                        <a href="collection.html">Gift Cards</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>About</h4>
+                        <a href="story.html">Our Story</a>
+                        <a href="story.html">Journal</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Social</h4>
+                        <a href="contact.html">Instagram</a>
+                        <a href="contact.html">TikTok</a>
+                        <a href="contact.html">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Perfume Culture. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="story.html">Privacy Policy</a>
+                    <a href="story.html">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

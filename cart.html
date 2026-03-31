@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | PERFUME CULTURE</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    
+    <nav class="navbar scrolled">
+        <div class="logo">PERFUME CULTURE</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="story.html">Story</a>
+            <a href="discover.html">Discover</a>
+        </div>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon" style="color: var(--text-main);">Cart (0)</a>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px; min-height: 100vh; display: flex; flex-direction: column;">
+        <section class="about fade-up" style="flex: 1; display: flex; align-items: center; justify-content: center; background-color: transparent;">
+            <div class="about-content">
+                <h2>Your Curated Selection</h2>
+                <div class="divider"></div>
+                <p class="story-text" style="max-width: 600px; margin-bottom: 3rem;">Your cart is currently empty. Discover your signature scent.</p>
+                <a href="collection.html" class="btn btn-primary">Return to Collection</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" style="margin-top: auto;">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>PERFUME CULTURE</h2>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <a href="collection.html">Shop</a>
+                        <a href="story.html">Story</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Perfume Culture. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

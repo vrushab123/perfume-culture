@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection | PERFUME CULTURE</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="logo">PERFUME CULTURE</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="story.html">Story</a>
+            <a href="discover.html">Discover</a>
+        </div>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon">Cart (0)</a>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px;">
+        <!-- Page Header -->
+        <section class="page-header" style="text-align: center; padding: 4rem 2rem;">
+            <h1 class="brand-title fade-up" style="font-size: clamp(2.5rem, 5vw, 4rem);">The Masterpieces</h1>
+            <p class="tagline fade-up delay-1" style="margin-top: 1rem;">Explore our entire curated selection of luxury scents</p>
+            <div class="divider fade-up" style="margin: 2rem auto;"></div>
+        </section>
+
+        <!-- Full Collection Grid -->
+        <section class="collection" style="padding-top: 2rem;">
+            <div class="collection-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                
+                <div class="product-card fade-up">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_1_1774931363808.png" alt="Oud Majesty">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oud Majesty</h3>
+                        <p>Deep wood and spiced amber</p>
+                        <span class="price">$245</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up delay-1">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_2_1774931383191.png" alt="Azure Mist">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Azure Mist</h3>
+                        <p>Fresh breeze, silver notes</p>
+                        <span class="price">$195</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up delay-2">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_3_1774931429309.png" alt="Rose Gold Radiance">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rose Gold Radiance</h3>
+                        <p>Floral heart, marble base</p>
+                        <span class="price">$285</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_2_1774931383191.png" alt="Midnight Elixir">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Midnight Elixir</h3>
+                        <p>Dark, mysterious, and complex</p>
+                        <span class="price">$220</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up delay-1">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_3_1774931429309.png" alt="Golden Amber">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Amber</h3>
+                        <p>Warm, rich vanilla and musk</p>
+                        <span class="price">$260</span>
+                    </div>
+                </div>
+
+                <div class="product-card fade-up delay-2">
+                    <div class="image-wrapper">
+                        <img src="assets/perfume_bottle_1_1774931363808.png" alt="Velvet Smoke">
+                        <div class="hover-overlay">
+                            <button class="btn btn-quickview">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Velvet Smoke</h3>
+                        <p>Incense and scorched earth</p>
+                        <span class="price">$210</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>PERFUME CULTURE</h2>
+                    <p>Subscribe for exclusive releases and private viewings.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Email Address">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Shop</h4>
+                        <a href="collection.html">Best Sellers</a>
+                        <a href="collection.html">Discovery Sets</a>
+                        <a href="collection.html">Gift Cards</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>About</h4>
+                        <a href="story.html">Our Story</a>
+                        <a href="story.html">Journal</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Social</h4>
+                        <a href="contact.html">Instagram</a>
+                        <a href="contact.html">TikTok</a>
+                        <a href="contact.html">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Perfume Culture. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="story.html">Privacy Policy</a>
+                    <a href="story.html">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

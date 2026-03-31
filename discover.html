@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover | PERFUME CULTURE</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body style="background-color: var(--bg-surface);">
+    
+    <nav class="navbar scrolled">
+        <div class="logo">PERFUME CULTURE</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="story.html">Story</a>
+            <a href="discover.html">Discover</a>
+        </div>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon">Cart (0)</a>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px;">
+        <!-- Interactive Fragrance Showcase -->
+        <section class="interactive" id="interactive" style="min-height: 90vh;">
+            <div class="interactive-header fade-up">
+                <h2>Olfactive Journey</h2>
+                <div class="divider"></div>
+                <p class="story-text" style="max-width: 600px; margin-top: 1rem;">Move your cursor to explore the architectural layers of an iconic Perfume Culture molecule.</p>
+            </div>
+            <div class="interactive-container" style="margin-top: 3rem;">
+                
+                <div class="notes-panel left-notes">
+                    <div class="note top-note fade-up">
+                        <h4>Top Notes (0-15 min)</h4>
+                        <p>Bergamot, Pink Peppercorn, Cardamom</p>
+                    </div>
+                    <div class="note base-note fade-up" style="margin-top: 150px;">
+                        <h4>Base Notes (12+ hrs)</h4>
+                        <p>Oud Wood, Vanilla Absolute, Musk</p>
+                    </div>
+                </div>
+
+                <div class="interactive-bottle scale-up">
+                    <img src="assets/perfume_bottle_2_1774931383191.png" alt="Interactive Bottle" class="bottle-img">
+                    <div class="glow-effect"></div>
+                </div>
+
+                <div class="notes-panel right-notes">
+                    <div class="note heart-note fade-up" style="margin-top: 80px;">
+                        <h4>Heart Notes (1-4 hrs)</h4>
+                        <p>Damascena Rose, Iris Pallida</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>PERFUME CULTURE</h2>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <a href="collection.html">Shop</a>
+                        <a href="story.html">Story</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Perfume Culture. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

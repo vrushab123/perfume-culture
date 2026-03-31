@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | PERFUME CULTURE</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="logo">PERFUME CULTURE</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="story.html">Story</a>
+            <a href="discover.html">Discover</a>
+        </div>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon">Cart (0)</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Story Hero Banner -->
+        <section class="story-hero" style="height: 60vh; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            <div class="parallax-bg" style="position: absolute; top: -20%; left: 0; width: 100%; height: 140%; background-image: linear-gradient(rgba(10,10,10,0.7), rgba(10,10,10,0.8)), url('assets/perfume_bottle_3_1774931429309.png'); background-size: cover; background-position: center; z-index: -1;"></div>
+            <div class="text-center" style="z-index: 2; padding: 2rem;">
+                <h1 class="brand-title fade-up">Our Story</h1>
+                <p class="tagline fade-up delay-1" style="color: var(--accent-gold);">The relentless pursuit of olfactive perfection</p>
+            </div>
+        </section>
+
+        <!-- Our Craftsmanship Section -->
+        <section class="experience" style="padding: 6rem 4rem;">
+            <div class="experience-split">
+                <div class="experience-image">
+                    <img src="assets/perfume_bottle_1_1774931363808.png" style="width: 100%; height: 100%; object-fit: cover;" alt="Craftsmanship">
+                </div>
+                <div class="experience-text fade-up">
+                    <h2 class="section-title">Rooted in Tradition</h2>
+                    <p class="story-text">Before a fragrance reaches your skin, it undergoes a meticulous journey of curation. We travel the world to find the purest ingredients—from the deep oud forests of Southeast Asia to the rose valleys of the Mediterranean.</p>
+                    <p class="story-text">Each note is extracted using techniques that respect the integrity of the raw material, honoring centuries of perfumery tradition while blending with modern molecular science.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" style="background-color: var(--bg-surface); padding-top: 6rem; padding-bottom: 6rem;">
+            <div class="about-content fade-up">
+                <h2>The Visionary Approach</h2>
+                <div class="divider"></div>
+                <p class="quote">"We do not make perfumes; we construct invisible architectures of identity."</p>
+                <p class="story-text" style="max-width: 800px; margin: 0 auto; text-align: center;">By working with master perfumers who dare to push boundaries, we have developed a signature style characterized by contrast and tension. Light cuts through dark; spice elevates floral; earth grounds the ethereal.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>PERFUME CULTURE</h2>
+                    <p>Subscribe for exclusive releases and private viewings.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Email Address">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Shop</h4>
+                        <a href="collection.html">Best Sellers</a>
+                        <a href="collection.html">Discovery Sets</a>
+                        <a href="collection.html">Gift Cards</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>About</h4>
+                        <a href="story.html">Our Story</a>
+                        <a href="story.html">Journal</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Social</h4>
+                        <a href="contact.html">Instagram</a>
+                        <a href="contact.html">TikTok</a>
+                        <a href="contact.html">Pinterest</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Perfume Culture. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="story.html">Privacy Policy</a>
+                    <a href="story.html">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Specific script for story parallax
+        gsap.to('.story-hero .parallax-bg', {
+            yPercent: 30,
+            ease: "none",
+            scrollTrigger: {
+                trigger: ".story-hero",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+    </script>
+</body>
+</html>
